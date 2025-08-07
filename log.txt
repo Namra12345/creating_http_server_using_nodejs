@@ -1,0 +1,14 @@
+function now() { [native code] }: / New request received
+function now() { [native code] }: /favicon.ico New request received
+function now() { [native code] }: /about New request received
+function now() { [native code] }: /favicon.ico New request received
+function now() { [native code] }: / New request received
+function now() { [native code] }: /favicon.ico New request received
+function now() { [native code] }: /service New request received
+function now() { [native code] }: /favicon.ico New request received
+function now() { [native code] }: / New request received
+function now() { [native code] }: /favicon.ico New request received
+function now() { [native code] }: /about New request received
+function now() { [native code] }: /favicon.ico New request received
+function now() { [native code] }: /service New request received
+function now() { [native code] }: /favicon.ico New request received
